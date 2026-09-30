@@ -18,4 +18,5 @@
 | 0014 | [Mirror the documentation to the GitHub Wiki](https://github.com/AnnabiGihed/RaidManager/wiki/ADR-0014-Mirror-the-documentation-to-the-GitHub-Wiki) | Proposed |
 | 0015 | [Gate pull requests on test coverage](https://github.com/AnnabiGihed/RaidManager/wiki/ADR-0015-Gate-pull-requests-on-test-coverage) | Proposed |
 | 0016 | [One Epic, Feature, Story and Task hierarchy](https://github.com/AnnabiGihed/RaidManager/wiki/ADR-0016-One-Epic-Feature-Story-and-Task-hierarchy) | Proposed |
-| 0017 | [Penpot mockups for all user-interface work](https://github.com/AnnabiGihed/RaidManager/wiki/ADR-0017-Penpot-mockups-for-all-user-interface-work) | Proposed |
+| 0017 | [Penpot mockups for all user-interface work](https://github.com/AnnabiGihed/RaidManager/wiki/ADR-0017-Penpot-mockups-for-all-user-interface-work) | Proposed, amended by 0018 |
+| 0018 | [Generate Penpot mockups and render their SVGs in the repository](https://github.com/AnnabiGihed/RaidManager/wiki/ADR-0018-Generate-Penpot-mockups-and-render-their-SVGs-in-the-repository) | Proposed |

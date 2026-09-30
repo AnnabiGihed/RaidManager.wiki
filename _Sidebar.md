@@ -36,3 +36,4 @@
   - [Coverage gate](ADR-0015-Gate-pull-requests-on-test-coverage)
   - [Work item hierarchy](ADR-0016-One-Epic-Feature-Story-and-Task-hierarchy)
   - [Penpot mockups](ADR-0017-Penpot-mockups-for-all-user-interface-work)
+  - [Generated Penpot mockups](ADR-0018-Generate-Penpot-mockups-and-render-their-SVGs-in-the-repository)

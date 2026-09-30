@@ -1,6 +1,6 @@
 > Generated from [`docs/adr/0017-penpot-mockups-for-ui-work.md`](https://github.com/AnnabiGihed/RaidManager/blob/main/docs/adr/0017-penpot-mockups-for-ui-work.md). Edit that file in the repository: changes made in the wiki are overwritten.
 
-- Status: Proposed
+- Status: Proposed, amended by [ADR-0018](https://github.com/AnnabiGihed/RaidManager/wiki/ADR-0018-Generate-Penpot-mockups-and-render-their-SVGs-in-the-repository)
 - Date: 2026-09-30
 - Deciders: Gihed Annabi
 
