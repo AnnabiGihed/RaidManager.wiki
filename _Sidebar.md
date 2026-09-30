@@ -12,6 +12,7 @@
   - [States and readiness](States-readiness-and-evidence)
 - [Diagram maintenance](Maintain-the-diagrams)
 - [Review a pull request](Review-a-pull-request)
+- [Design a screen](Design-a-screen-in-Penpot)
 - [Glossary](Glossary)
 - [API contracts](API-contract-scope)
 - [Project automation](Project-automation)
@@ -34,3 +35,4 @@
   - [GitHub Wiki mirror](ADR-0014-Mirror-the-documentation-to-the-GitHub-Wiki)
   - [Coverage gate](ADR-0015-Gate-pull-requests-on-test-coverage)
   - [Work item hierarchy](ADR-0016-One-Epic-Feature-Story-and-Task-hierarchy)
+  - [Penpot mockups](ADR-0017-Penpot-mockups-for-all-user-interface-work)
