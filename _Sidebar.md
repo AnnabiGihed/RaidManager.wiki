@@ -32,3 +32,4 @@
   - [Interactive Server rendering with Radzen](ADR-0012-Interactive-Server-rendering-with-Radzen)
   - [Scalar API reference](ADR-0013-Scalar-as-the-API-reference-page)
   - [GitHub Wiki mirror](ADR-0014-Mirror-the-documentation-to-the-GitHub-Wiki)
+  - [Coverage gate](ADR-0015-Gate-pull-requests-on-test-coverage)

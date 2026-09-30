@@ -16,3 +16,4 @@
 | 0012 | [Interactive Server rendering with Radzen](https://github.com/AnnabiGihed/RaidManager/wiki/ADR-0012-Interactive-Server-rendering-with-Radzen) | Proposed |
 | 0013 | [Scalar as the API reference page](https://github.com/AnnabiGihed/RaidManager/wiki/ADR-0013-Scalar-as-the-API-reference-page) | Proposed |
 | 0014 | [Mirror the documentation to the GitHub Wiki](https://github.com/AnnabiGihed/RaidManager/wiki/ADR-0014-Mirror-the-documentation-to-the-GitHub-Wiki) | Proposed |
+| 0015 | [Gate pull requests on test coverage](https://github.com/AnnabiGihed/RaidManager/wiki/ADR-0015-Gate-pull-requests-on-test-coverage) | Proposed |
