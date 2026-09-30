@@ -1,0 +1,18 @@
+> Generated from [`docs/adr/README.md`](https://github.com/AnnabiGihed/RaidManager/blob/main/docs/adr/README.md). Edit that file in the repository: changes made in the wiki are overwritten.
+
+| Number | Decision | Status |
+| --- | --- | --- |
+| 0001 | [Foundation and authentication](https://github.com/AnnabiGihed/RaidManager/wiki/ADR-0001-Foundation-authentication-and-game-data-sources) | Accepted |
+| 0002 | [Use a desktop companion for character sync](https://github.com/AnnabiGihed/RaidManager/wiki/ADR-0002-Use-a-desktop-companion-for-character-synchronization) | Accepted |
+| 0003 | [Publish documentation through GitHub Pages](https://github.com/AnnabiGihed/RaidManager/wiki/ADR-0003-Publish-documentation-through-GitHub-Pages) | Accepted |
+| 0004 | [Use protected automatic squash merges](https://github.com/AnnabiGihed/RaidManager/wiki/ADR-0004-Use-protected-automatic-squash-merges) | Proposed |
+| 0005 | [Require viewed files before approval](https://github.com/AnnabiGihed/RaidManager/wiki/ADR-0005-Require-viewed-files-before-approval) | Superseded by 0009 |
+| 0006 | [Review by the operator before a peer](https://github.com/AnnabiGihed/RaidManager/wiki/ADR-0006-Review-by-the-operator-before-a-peer) | Proposed |
+| 0007 | [Queue auto-merge when the operator marks a pull request ready](https://github.com/AnnabiGihed/RaidManager/wiki/ADR-0007-Queue-auto-merge-when-the-operator-marks-a-pull-request-ready) | Superseded by 0008 |
+| 0008 | [Merge approved pull requests with the workflow token](https://github.com/AnnabiGihed/RaidManager/wiki/ADR-0008-Merge-approved-pull-requests-with-the-workflow-token) | Proposed |
+| 0009 | [Prove reviews with meaningful comments](https://github.com/AnnabiGihed/RaidManager/wiki/ADR-0009-Prove-reviews-with-meaningful-comments) | Proposed |
+| 0010 | [Read queries from the write database](https://github.com/AnnabiGihed/RaidManager/wiki/ADR-0010-Read-queries-from-the-write-database) | Proposed |
+| 0011 | [Website session and API trust](https://github.com/AnnabiGihed/RaidManager/wiki/ADR-0011-Website-session-and-API-trust) | Proposed |
+| 0012 | [Interactive Server rendering with Radzen](https://github.com/AnnabiGihed/RaidManager/wiki/ADR-0012-Interactive-Server-rendering-with-Radzen) | Proposed |
+| 0013 | [Scalar as the API reference page](https://github.com/AnnabiGihed/RaidManager/wiki/ADR-0013-Scalar-as-the-API-reference-page) | Proposed |
+| 0014 | [Mirror the documentation to the GitHub Wiki](https://github.com/AnnabiGihed/RaidManager/wiki/ADR-0014-Mirror-the-documentation-to-the-GitHub-Wiki) | Proposed |
