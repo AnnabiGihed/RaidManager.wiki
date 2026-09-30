@@ -37,3 +37,4 @@
   - [Work item hierarchy](ADR-0016-One-Epic-Feature-Story-and-Task-hierarchy)
   - [Penpot mockups](ADR-0017-Penpot-mockups-for-all-user-interface-work)
   - [Generated Penpot mockups](ADR-0018-Generate-Penpot-mockups-and-render-their-SVGs-in-the-repository)
+  - [Dark design system](ADR-0019-A-dark-design-system-with-an-app-shell-on-every-screen)

@@ -19,4 +19,5 @@
 | 0015 | [Gate pull requests on test coverage](https://github.com/AnnabiGihed/RaidManager/wiki/ADR-0015-Gate-pull-requests-on-test-coverage) | Proposed |
 | 0016 | [One Epic, Feature, Story and Task hierarchy](https://github.com/AnnabiGihed/RaidManager/wiki/ADR-0016-One-Epic-Feature-Story-and-Task-hierarchy) | Proposed |
 | 0017 | [Penpot mockups for all user-interface work](https://github.com/AnnabiGihed/RaidManager/wiki/ADR-0017-Penpot-mockups-for-all-user-interface-work) | Proposed, amended by 0018 |
-| 0018 | [Generate Penpot mockups and render their SVGs in the repository](https://github.com/AnnabiGihed/RaidManager/wiki/ADR-0018-Generate-Penpot-mockups-and-render-their-SVGs-in-the-repository) | Proposed |
+| 0018 | [Generate Penpot mockups and render their SVGs in the repository](https://github.com/AnnabiGihed/RaidManager/wiki/ADR-0018-Generate-Penpot-mockups-and-render-their-SVGs-in-the-repository) | Proposed, amended by 0019 |
+| 0019 | [A dark design system with an app shell on every screen](https://github.com/AnnabiGihed/RaidManager/wiki/ADR-0019-A-dark-design-system-with-an-app-shell-on-every-screen) | Proposed |
