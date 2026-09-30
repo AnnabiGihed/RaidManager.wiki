@@ -33,3 +33,4 @@
   - [Scalar API reference](ADR-0013-Scalar-as-the-API-reference-page)
   - [GitHub Wiki mirror](ADR-0014-Mirror-the-documentation-to-the-GitHub-Wiki)
   - [Coverage gate](ADR-0015-Gate-pull-requests-on-test-coverage)
+  - [Work item hierarchy](ADR-0016-One-Epic-Feature-Story-and-Task-hierarchy)
