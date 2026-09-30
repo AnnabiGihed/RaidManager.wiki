@@ -1,1 +1,1 @@
-Generated from the [`docs/`](https://github.com/AnnabiGihed/RaidManager/tree/main/docs) folder at [`7b05b28`](https://github.com/AnnabiGihed/RaidManager/commit/7b05b28753c0cfd20345d33d1c6c602404c5bfa0). Edit the documentation there, never in the wiki.
+Generated from the [`docs/`](https://github.com/AnnabiGihed/RaidManager/tree/main/docs) folder at [`a5d8565`](https://github.com/AnnabiGihed/RaidManager/commit/a5d85656867ac94dbd7cb24db4a2b8416809c538). Edit the documentation there, never in the wiki.
