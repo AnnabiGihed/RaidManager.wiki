@@ -22,3 +22,4 @@
 | 0018 | [Generate Penpot mockups and render their SVGs in the repository](https://github.com/AnnabiGihed/RaidManager/wiki/ADR-0018-Generate-Penpot-mockups-and-render-their-SVGs-in-the-repository) | Proposed, amended by 0019 |
 | 0019 | [A dark design system with an app shell on every screen](https://github.com/AnnabiGihed/RaidManager/wiki/ADR-0019-A-dark-design-system-with-an-app-shell-on-every-screen) | Proposed |
 | 0020 | [Fail pull requests on SonarCloud findings](https://github.com/AnnabiGihed/RaidManager/wiki/ADR-0020-Fail-pull-requests-on-SonarCloud-findings) | Proposed |
+| 0021 | [Import the roster into the addon by pasting a code](https://github.com/AnnabiGihed/RaidManager/wiki/ADR-0021-Import-the-roster-into-the-addon-by-pasting-a-code) | Proposed |
