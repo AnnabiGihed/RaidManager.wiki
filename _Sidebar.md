@@ -40,3 +40,4 @@
   - [Dark design system](ADR-0019-A-dark-design-system-with-an-app-shell-on-every-screen)
   - [SonarCloud findings](ADR-0020-Fail-pull-requests-on-SonarCloud-findings)
   - [Addon roster import](ADR-0021-Import-the-roster-into-the-addon-by-pasting-a-code)
+  - [Discord role checks](ADR-0022-Check-Discord-roles-at-action-time)
