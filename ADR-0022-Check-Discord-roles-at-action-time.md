@@ -1,6 +1,7 @@
 > Generated from [`docs/adr/0022-check-discord-roles-at-action-time.md`](https://github.com/AnnabiGihed/RaidManager/blob/main/docs/adr/0022-check-discord-roles-at-action-time.md). Edit that file in the repository: changes made in the wiki are overwritten.
 
-- Status: Proposed
+- Status: Proposed; the fixed Officer and Raid leader roles and the highest-role rule are replaced by
+  [ADR-0024](https://github.com/AnnabiGihed/RaidManager/wiki/ADR-0024-Give-each-community-its-own-roles-with-permissions)
 - Date: 2026-10-01
 - Deciders: Gihed Annabi
 

@@ -25,3 +25,4 @@
 | 0021 | [Import the roster into the addon by pasting a code](https://github.com/AnnabiGihed/RaidManager/wiki/ADR-0021-Import-the-roster-into-the-addon-by-pasting-a-code) | Proposed |
 | 0022 | [Check Discord roles at action time](https://github.com/AnnabiGihed/RaidManager/wiki/ADR-0022-Check-Discord-roles-at-action-time) | Proposed |
 | 0023 | [Read a player's Discord servers at sign-in](https://github.com/AnnabiGihed/RaidManager/wiki/ADR-0023-Read-a-player-s-Discord-servers-at-sign-in) | Proposed |
+| 0024 | [Give each community its own roles with permissions](https://github.com/AnnabiGihed/RaidManager/wiki/ADR-0024-Give-each-community-its-own-roles-with-permissions) | Proposed |

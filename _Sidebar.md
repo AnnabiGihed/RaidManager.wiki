@@ -43,3 +43,4 @@
   - [Addon roster import](ADR-0021-Import-the-roster-into-the-addon-by-pasting-a-code)
   - [Discord role checks](ADR-0022-Check-Discord-roles-at-action-time)
   - [Discord servers at sign-in](ADR-0023-Read-a-player-s-Discord-servers-at-sign-in)
+  - [Community roles](ADR-0024-Give-each-community-its-own-roles-with-permissions)

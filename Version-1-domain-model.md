@@ -20,9 +20,11 @@ Source: [Mermaid](https://github.com/AnnabiGihed/RaidManager/wiki/diagrams/domai
 
 ## Identity and community
 
-A community is a linked Discord server. The user who added the bot is its Administrator, and its role mappings say
-which Discord roles give Officer or Raid leader. Membership and each member's Discord roles stay in Discord: a member's
-role is read from Discord when an action needs it ([ADR-0022](https://github.com/AnnabiGihed/RaidManager/wiki/ADR-0022-Check-Discord-roles-at-action-time)).
+A community is a linked Discord server. The user who added the bot is its Administrator. The community holds its roles,
+starting with the Officer and Raid leader presets, each allowing a set of permissions, and its role mappings say which
+Discord roles give which roles ([ADR-0024](https://github.com/AnnabiGihed/RaidManager/wiki/ADR-0024-Give-each-community-its-own-roles-with-permissions)). Membership and each
+member's Discord roles stay in Discord: what a member may do is read from Discord when an action needs it
+([ADR-0022](https://github.com/AnnabiGihed/RaidManager/wiki/ADR-0022-Check-Discord-roles-at-action-time)).
 That same user can authorize companion pairings and request character claims across multiple game accounts.
 
 [![Identity model with community membership, Discord identity, companion pairings, and claims](https://github.com/AnnabiGihed/RaidManager/wiki/diagrams/domain-identity.svg)](../diagrams/domain-identity.svg)
