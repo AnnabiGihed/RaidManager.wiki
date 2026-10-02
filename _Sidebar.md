@@ -19,6 +19,9 @@
 - [Project automation](Project-automation)
 - [Work management specification](Work-Management-and-Delivery-Specification)
 - [Warmane lockout evidence](Warmane-raid-lockout-evidence)
+- **Planning**
+  - [Release v1.0](Release-v1-0)
+  - [Sprint 1](Sprint-1)
 - **Decisions**
   - [Index](Architecture-Decision-Records)
   - [Foundation and authentication](ADR-0001-Foundation-authentication-and-game-data-sources)
