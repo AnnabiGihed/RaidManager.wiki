@@ -20,8 +20,16 @@
 - [Work management specification](Work-Management-and-Delivery-Specification)
 - [Warmane lockout evidence](Warmane-raid-lockout-evidence)
 - **Planning**
+  - [Release v0.1](Release-v0-1)
+  - [Release v0.2](Release-v0-2)
+  - [Release v0.3](Release-v0-3)
+  - [Release v0.4](Release-v0-4)
   - [Release v1.0](Release-v1-0)
   - [Sprint 1](Sprint-1)
+  - [Sprint 2](Sprint-2)
+  - [Sprint 3](Sprint-3)
+  - [Sprint 4](Sprint-4)
+  - [Sprint 5](Sprint-5)
 - **Decisions**
   - [Index](Architecture-Decision-Records)
   - [Foundation and authentication](ADR-0001-Foundation-authentication-and-game-data-sources)
