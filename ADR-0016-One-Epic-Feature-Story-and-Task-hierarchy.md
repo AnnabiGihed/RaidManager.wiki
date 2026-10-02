@@ -1,6 +1,6 @@
 > Generated from [`docs/adr/0016-epic-feature-story-task-hierarchy.md`](https://github.com/AnnabiGihed/RaidManager/blob/main/docs/adr/0016-epic-feature-story-task-hierarchy.md). Edit that file in the repository: changes made in the wiki are overwritten.
 
-- Status: Proposed
+- Status: Superseded by [ADR-0025](https://github.com/AnnabiGihed/RaidManager/wiki/ADR-0025-Classify-work-items-by-intent-with-spikes-under-features)
 - Date: 2026-09-30
 - Deciders: Gihed Annabi
 

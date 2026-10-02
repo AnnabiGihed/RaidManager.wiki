@@ -44,3 +44,4 @@
   - [Discord role checks](ADR-0022-Check-Discord-roles-at-action-time)
   - [Discord servers at sign-in](ADR-0023-Read-a-player-s-Discord-servers-at-sign-in)
   - [Community roles](ADR-0024-Give-each-community-its-own-roles-with-permissions)
+  - [Work item classification](ADR-0025-Classify-work-items-by-intent-with-spikes-under-features)
