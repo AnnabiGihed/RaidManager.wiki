@@ -24,3 +24,4 @@
 | 0020 | [Fail pull requests on SonarCloud findings](https://github.com/AnnabiGihed/RaidManager/wiki/ADR-0020-Fail-pull-requests-on-SonarCloud-findings) | Proposed |
 | 0021 | [Import the roster into the addon by pasting a code](https://github.com/AnnabiGihed/RaidManager/wiki/ADR-0021-Import-the-roster-into-the-addon-by-pasting-a-code) | Proposed |
 | 0022 | [Check Discord roles at action time](https://github.com/AnnabiGihed/RaidManager/wiki/ADR-0022-Check-Discord-roles-at-action-time) | Proposed |
+| 0023 | [Read a player's Discord servers at sign-in](https://github.com/AnnabiGihed/RaidManager/wiki/ADR-0023-Read-a-player-s-Discord-servers-at-sign-in) | Proposed |
