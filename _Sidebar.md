@@ -17,6 +17,7 @@
 - [Glossary](Glossary)
 - [API contracts](API-contract-scope)
 - [Project automation](Project-automation)
+- [Work management specification](Work-Management-and-Delivery-Specification)
 - [Warmane lockout evidence](Warmane-raid-lockout-evidence)
 - **Decisions**
   - [Index](Architecture-Decision-Records)
@@ -45,3 +46,4 @@
   - [Discord servers at sign-in](ADR-0023-Read-a-player-s-Discord-servers-at-sign-in)
   - [Community roles](ADR-0024-Give-each-community-its-own-roles-with-permissions)
   - [Work item classification](ADR-0025-Classify-work-items-by-intent-with-spikes-under-features)
+  - [Work management specification adoption](ADR-0026-Adopt-the-Work-Management-and-Delivery-Specification)

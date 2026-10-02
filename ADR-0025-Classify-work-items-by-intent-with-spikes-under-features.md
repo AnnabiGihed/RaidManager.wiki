@@ -1,6 +1,6 @@
 > Generated from [`docs/adr/0025-classify-work-items-with-spikes-under-features.md`](https://github.com/AnnabiGihed/RaidManager/blob/main/docs/adr/0025-classify-work-items-with-spikes-under-features.md). Edit that file in the repository: changes made in the wiki are overwritten.
 
-- Status: Proposed
+- Status: Proposed, superseded in part by [ADR-0026](https://github.com/AnnabiGihed/RaidManager/wiki/ADR-0026-Adopt-the-Work-Management-and-Delivery-Specification)
 - Date: 2026-10-02
 - Deciders: Gihed Annabi
 - Supersedes: [ADR-0016](https://github.com/AnnabiGihed/RaidManager/wiki/ADR-0016-One-Epic-Feature-Story-and-Task-hierarchy)
