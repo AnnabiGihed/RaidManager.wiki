@@ -1,7 +1,7 @@
 > Generated from [`docs/explanation/architecture.md`](https://github.com/AnnabiGihed/RaidManager/blob/main/docs/explanation/architecture.md). Edit that file in the repository: changes made in the wiki are overwritten.
 
 RaidManager follows Clean Architecture with separate Identity, Characters, Communities, and Raids domain areas.
-The solution targets .NET 10, C# 14, Blazor, ASP.NET Core, SQL Server, Aspire, and Pivot.Framework.
+The solution targets .NET 10, C# 14, Blazor, ASP.NET Core, PostgreSQL, Aspire, and Pivot.Framework.
 The first [Architecture Decision Record (ADR)](https://github.com/AnnabiGihed/RaidManager/wiki/Architecture-Decision-Records) records Discord-only authentication and
 Warmane-first data sources. The [companion ADR](https://github.com/AnnabiGihed/RaidManager/wiki/ADR-0002-Use-a-desktop-companion-for-character-synchronization) records
 the upload path.
@@ -18,12 +18,12 @@ The web app signs players in with Discord and keeps a cookie session
 ([ADR-0011](https://github.com/AnnabiGihed/RaidManager/wiki/ADR-0011-Website-session-and-API-trust)); it runs in Interactive Server mode with Radzen
 ([ADR-0012](https://github.com/AnnabiGihed/RaidManager/wiki/ADR-0012-Interactive-Server-rendering-with-Radzen)).
 The Discord worker logs its startup and waits; it has no interaction gateway.
-The Aspire AppHost starts the API, web app, bot host, and a local SQL Server resource.
+The Aspire AppHost starts the API, web app, bot host, and a local PostgreSQL resource.
 The Domain project contains initial aggregates and value objects. The Application project has the first commands, to
 resolve a Discord sign-in to one user and to approve or reject a character claim, and a query listing the claims
 awaiting a player's decision. Queries read the write database through no-tracking readers
 ([ADR-0010](https://github.com/AnnabiGihed/RaidManager/wiki/ADR-0010-Read-queries-from-the-write-database)). The Entity Framework Core project persists the
-`User` and `Character` aggregates on SQL Server and records domain events in an outbox table; nothing delivers them
+`User` and `Character` aggregates on PostgreSQL and records domain events in an outbox table; nothing delivers them
 yet. The API sends the sign-in command for the website.
 There is no addon or companion project yet.
 
