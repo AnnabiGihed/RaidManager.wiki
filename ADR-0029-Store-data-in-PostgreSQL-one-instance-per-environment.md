@@ -41,9 +41,9 @@ Nothing is deployed yet, so no stored data has to move.
   on its own.
 - **No instance publishes a port.** Each is reachable only on its environment's Compose network, never on the shared
   `web` network.
-- **Its password is a secret** delivered like the others ([ADR-0028](https://github.com/AnnabiGihed/RaidManager/wiki/ADR-0028-Keep-the-test-environment-s-secrets-in-a-GitHub-environment));
-  the AppHost's PostgreSQL password parameter replaces `sql-password` in ADR-0028's table, which #386 revises for the
-  three environments.
+- **Its password is a secret** delivered like the others ([ADR-0028](https://github.com/AnnabiGihed/RaidManager/wiki/ADR-0028-Keep-each-environment-s-secrets-in-its-GitHub-environment));
+  the AppHost's PostgreSQL password parameter replaces `sql-password`, and ADR-0028 names it `POSTGRES_PASSWORD` in
+  each environment.
 - **Memory is capped per instance:** `shared_buffers` of 64 MB with a 192 MB container limit for dev and test, and
   128 MB with a 320 MB limit for production.
 
