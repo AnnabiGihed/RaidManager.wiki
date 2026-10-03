@@ -59,3 +59,4 @@
   - [Work item classification](ADR-0025-Classify-work-items-by-intent-with-spikes-under-features)
   - [Work management specification adoption](ADR-0026-Adopt-the-Work-Management-and-Delivery-Specification)
   - [OVH test environment](ADR-0027-Run-the-test-environment-on-one-OVH-VPS-with-Docker-Compose)
+  - [Test environment secrets](ADR-0028-Keep-the-test-environment-s-secrets-in-a-GitHub-environment)
