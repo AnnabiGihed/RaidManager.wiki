@@ -58,3 +58,4 @@
   - [Community roles](ADR-0024-Give-each-community-its-own-roles-with-permissions)
   - [Work item classification](ADR-0025-Classify-work-items-by-intent-with-spikes-under-features)
   - [Work management specification adoption](ADR-0026-Adopt-the-Work-Management-and-Delivery-Specification)
+  - [OVH test environment](ADR-0027-Run-the-test-environment-on-one-OVH-VPS-with-Docker-Compose)

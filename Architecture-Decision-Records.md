@@ -28,3 +28,4 @@
 | 0024 | [Give each community its own roles with permissions](https://github.com/AnnabiGihed/RaidManager/wiki/ADR-0024-Give-each-community-its-own-roles-with-permissions) | Proposed |
 | 0025 | [Classify work items by intent, with spikes under features](https://github.com/AnnabiGihed/RaidManager/wiki/ADR-0025-Classify-work-items-by-intent-with-spikes-under-features) | Proposed, superseded in part by 0026 |
 | 0026 | [Adopt the Work Management and Delivery Specification](https://github.com/AnnabiGihed/RaidManager/wiki/ADR-0026-Adopt-the-Work-Management-and-Delivery-Specification) | Proposed |
+| 0027 | [Run the test environment on one OVH VPS with Docker Compose](https://github.com/AnnabiGihed/RaidManager/wiki/ADR-0027-Run-the-test-environment-on-one-OVH-VPS-with-Docker-Compose) | Proposed |
