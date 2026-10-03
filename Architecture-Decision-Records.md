@@ -31,3 +31,4 @@
 | 0027 | [Run the test environment on one OVH VPS with Docker Compose](https://github.com/AnnabiGihed/RaidManager/wiki/ADR-0027-Run-the-test-environment-on-one-OVH-VPS-with-Docker-Compose) | Proposed, amended by 0029 |
 | 0028 | [Keep each environment's secrets in its GitHub environment](https://github.com/AnnabiGihed/RaidManager/wiki/ADR-0028-Keep-each-environment-s-secrets-in-its-GitHub-environment) | Proposed |
 | 0029 | [Store data in PostgreSQL, one instance per environment](https://github.com/AnnabiGihed/RaidManager/wiki/ADR-0029-Store-data-in-PostgreSQL-one-instance-per-environment) | Proposed |
+| 0030 | [Pair the companion with a confirmed code and a revocable device token](https://github.com/AnnabiGihed/RaidManager/wiki/ADR-0030-Pair-the-companion-with-a-confirmed-code-and-a-revocable-device-token) | Proposed |

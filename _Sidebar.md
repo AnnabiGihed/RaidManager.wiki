@@ -10,6 +10,7 @@
   - [Account and character sequences](Account-and-character-sequences)
   - [Raid sequences](Raid-planning-and-raid-night-sequences)
   - [States and readiness](States-readiness-and-evidence)
+  - [Companion threat model](Companion-pairing-and-claim-threat-model)
 - [Diagram maintenance](Maintain-the-diagrams)
 - [Review a pull request](Review-a-pull-request)
 - [Design a screen](Design-a-screen-in-Penpot)
@@ -62,3 +63,4 @@
   - [OVH test environment](ADR-0027-Run-the-test-environment-on-one-OVH-VPS-with-Docker-Compose)
   - [Environment secrets](ADR-0028-Keep-each-environment-s-secrets-in-its-GitHub-environment)
   - [PostgreSQL](ADR-0029-Store-data-in-PostgreSQL-one-instance-per-environment)
+  - [Companion pairing](ADR-0030-Pair-the-companion-with-a-confirmed-code-and-a-revocable-device-token)
