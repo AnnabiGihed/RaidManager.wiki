@@ -14,6 +14,7 @@
 - [Review a pull request](Review-a-pull-request)
 - [Design a screen](Design-a-screen-in-Penpot)
 - [Set up Discord](Set-up-the-Discord-application-and-bot)
+- [Provision the test server](Provision-the-test-server)
 - [Glossary](Glossary)
 - [API contracts](API-contract-scope)
 - [Project automation](Project-automation)
