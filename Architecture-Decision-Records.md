@@ -34,3 +34,4 @@
 | 0030 | [Pair the companion with a confirmed code and a revocable device token](https://github.com/AnnabiGihed/RaidManager/wiki/ADR-0030-Pair-the-companion-with-a-confirmed-code-and-a-revocable-device-token) | Accepted |
 | 0031 | [Build the WoW addon in Lua 5.1 in `src/Addon`, checked by busted, luacheck and StyLua](https://github.com/AnnabiGihed/RaidManager/wiki/ADR-0031-Build-the-WoW-addon-in-Lua-5-1-in-src-Addon-checked-by-busted-luacheck-and-StyLua) | Proposed |
 | 0032 | [Build the Windows companion in Avalonia with a window and a tray icon](https://github.com/AnnabiGihed/RaidManager/wiki/ADR-0032-Build-the-Windows-companion-in-Avalonia-with-a-window-and-a-tray-icon) | Accepted |
+| 0033 | [Publish the companion through the Microsoft Store from GitHub Actions](https://github.com/AnnabiGihed/RaidManager/wiki/ADR-0033-Publish-the-companion-through-the-Microsoft-Store-from-GitHub-Actions) | Proposed |
