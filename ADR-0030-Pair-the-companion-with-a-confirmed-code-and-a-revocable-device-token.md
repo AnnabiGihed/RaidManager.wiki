@@ -1,8 +1,9 @@
 > Generated from [`docs/adr/0030-pair-the-companion-with-a-confirmed-code.md`](https://github.com/AnnabiGihed/RaidManager/blob/main/docs/adr/0030-pair-the-companion-with-a-confirmed-code.md). Edit that file in the repository: changes made in the wiki are overwritten.
 
-- Status: Proposed
+- Status: Accepted
 - Date: 2026-10-03
 - Deciders: Gihed Annabi
+- Accepted: 2026-10-04, with its first implementation in #382 (owner decision recorded on #382)
 
 ## Context
 
