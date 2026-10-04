@@ -18,6 +18,7 @@
 - [Provision the server](Provision-the-server)
 - [Glossary](Glossary)
 - [API contracts](API-contract-scope)
+- [Addon snapshot contract](Addon-snapshot-contract-SavedVariables)
 - [Project automation](Project-automation)
 - [Work management specification](Work-Management-and-Delivery-Specification)
 - [Warmane lockout evidence](Warmane-raid-lockout-evidence)
