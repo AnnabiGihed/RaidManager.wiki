@@ -25,7 +25,11 @@ awaiting a player's decision. Queries read the write database through no-trackin
 ([ADR-0010](https://github.com/AnnabiGihed/RaidManager/wiki/ADR-0010-Read-queries-from-the-write-database)). The Entity Framework Core project persists the
 `User` and `Character` aggregates on PostgreSQL and records domain events in an outbox table; nothing delivers them
 yet. The API sends the sign-in command for the website.
-There is no addon or companion project yet.
+The WoW addon lives in `src/Addon` ([ADR-0031](https://github.com/AnnabiGihed/RaidManager/wiki/ADR-0031-Build-the-WoW-addon-in-Lua-5-1-in-src-Addon-checked-by-busted-luacheck-and-StyLua)). The
+desktop companion ([ADR-0032](https://github.com/AnnabiGihed/RaidManager/wiki/ADR-0032-Build-the-Windows-companion-in-Avalonia-with-a-window-and-a-tray-icon)) is an Avalonia application for
+Windows in two projects: `RaidManager.Companion.Client` holds its view models, API client and token store, and
+`RaidManager.Companion` its window, tray icon and Windows-only code. It pairs with the player's account; reading the
+addon's files and uploading them come next.
 
 ## System context
 

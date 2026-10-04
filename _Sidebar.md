@@ -67,3 +67,4 @@
   - [PostgreSQL](ADR-0029-Store-data-in-PostgreSQL-one-instance-per-environment)
   - [Companion pairing](ADR-0030-Pair-the-companion-with-a-confirmed-code-and-a-revocable-device-token)
   - [WoW addon in Lua](ADR-0031-Build-the-WoW-addon-in-Lua-5-1-in-src-Addon-checked-by-busted-luacheck-and-StyLua)
+  - [Windows companion in Avalonia](ADR-0032-Build-the-Windows-companion-in-Avalonia-with-a-window-and-a-tray-icon)
