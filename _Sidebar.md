@@ -14,6 +14,7 @@
 - [Diagram maintenance](Maintain-the-diagrams)
 - [Review a pull request](Review-a-pull-request)
 - [Design a screen](Design-a-screen-in-Penpot)
+- [Test the addon](Test-the-addon)
 - [Set up Discord](Set-up-the-Discord-application-and-bot)
 - [Provision the server](Provision-the-server)
 - [Glossary](Glossary)
@@ -65,3 +66,4 @@
   - [Environment secrets](ADR-0028-Keep-each-environment-s-secrets-in-its-GitHub-environment)
   - [PostgreSQL](ADR-0029-Store-data-in-PostgreSQL-one-instance-per-environment)
   - [Companion pairing](ADR-0030-Pair-the-companion-with-a-confirmed-code-and-a-revocable-device-token)
+  - [WoW addon in Lua](ADR-0031-Build-the-WoW-addon-in-Lua-5-1-in-src-Addon-checked-by-busted-luacheck-and-StyLua)
