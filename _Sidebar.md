@@ -69,3 +69,4 @@
   - [WoW addon in Lua](ADR-0031-Build-the-WoW-addon-in-Lua-5-1-in-src-Addon-checked-by-busted-luacheck-and-StyLua)
   - [Windows companion in Avalonia](ADR-0032-Build-the-Windows-companion-in-Avalonia-with-a-window-and-a-tray-icon)
   - [Companion in the Microsoft Store](ADR-0033-Publish-the-companion-through-the-Microsoft-Store-from-GitHub-Actions)
+  - [Workflows on a self-hosted runner](ADR-0034-Run-the-workflows-on-the-owner-s-self-hosted-runner)
